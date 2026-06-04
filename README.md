@@ -1,0 +1,2 @@
+# Multi-Region-Media-Pipeline-AWS-Serverless-Stack-Lambda-Step-Functions-PySpark-and-Apache-Parquet
+A multi-region serverless data engineering platform ofor ingestion, transformation, and analytical structuring of global social media metrics with daily high-volume API data fetches, enforces automated schema validation and quality constraints, and optimizes unstructured payloads into compressed columnar storage for instant, serverless SQL querying
